@@ -2,7 +2,7 @@
 
 **Computer Science Student · Backend Development · Competitive Programming**
 
-[LinkedIn](https://www.linkedin.com/in/obada-joba) · [Codeforces](https://codeforces.com/profile/Obadajo) · [LeetCode](https://leetcode.com/u/JZWJ0M6VQj/) · [VJudge](https://vjudge.net/user/Obadajo) · [Boot.dev](https://www.boot.dev/u/obada-joba)
+[LinkedIn](https://www.linkedin.com/in/obada-joba) · [LeetCode](https://leetcode.com/u/JZWJ0M6VQj/) · [VJudge](https://vjudge.net/user/Obadajo) · [Boot.dev](https://www.boot.dev/u/obada-joba)
 
 ## About
 
@@ -19,8 +19,8 @@ I completed backend development training as a Software Engineering Intern at ASA
 
 ## Competitive Programming
 
-- Codeforces [Obadajo](https://codeforces.com/profile/Obadajo): max rating **1426 (Specialist)**
-- **800+** problems solved and 31 rated contests
+- Codeforces **Specialist**
+- Solved more than **1000** problems
 - Competed in IEEE Xtreme
 
 ## Skills
