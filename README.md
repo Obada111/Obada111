@@ -1,86 +1,31 @@
-<div align="center">
-  <!-- Header GIF -->
-  <img src="https://i.pinimg.com/originals/ac/d0/e9/acd0e9e6ccf459db2038323321529132.gif" alt="header-gif" width="520"/>
+# Obada Joba
 
-  <h1 align="center">hey there 👋 I'm Obada Joba</h1>
+**Computer Science Student · Backend Development · Competitive Programming**
 
-  <!-- Badges -->
-  <p>
-    <a href="https://www.linkedin.com/in/obada-joba" target="_blank">
-      <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="28" alt="linkedin" />
-    </a>
-    <a href="https://github.com/Obada111" target="_blank">
-      <img src="https://img.shields.io/static/v1?message=GitHub&logo=github&label=&color=181717&logoColor=white&style=for-the-badge" height="28" alt="github" />
-    </a>
-    <a href="https://vjudge.net/user/Obadajo" target="_blank">
-      <img src="https://img.shields.io/static/v1?message=VJudge&label=&color=007EC6&logoColor=white&style=for-the-badge" height="28" alt="vjudge" />
-    </a>
-    <a href="https://www.boot.dev/u/obada-joba" target="_blank">
-      <img src="https://img.shields.io/static/v1?message=Boot.dev&logo=&label=&color=00D084&logoColor=white&style=for-the-badge" height="28" alt="boot.dev" />
-    </a>
-    <a href="https://leetcode.com/u/JZWJ0M6VQj/" target="_blank">
-      <img src="https://img.shields.io/static/v1?message=LeetCode&logo=leetcode&label=&color=FFA116&logoColor=white&style=for-the-badge" height="28" alt="leetcode" />
-    </a>
-  </p>
-</div>
+[LinkedIn](https://www.linkedin.com/in/obada-joba) · [Codeforces](https://codeforces.com/profile/Obadajo) · [LeetCode](https://leetcode.com/u/JZWJ0M6VQj/) · [VJudge](https://vjudge.net/user/Obadajo) · [Boot.dev](https://www.boot.dev/u/obada-joba)
 
----
+## About
 
-## 👨‍🎓 About Me
-- 🇵🇸 I'm **Obada Joba** — 3rd year Computer Science student at **Palestine Polytechnic University**.
-- 💻 C++ programmer focused on **Competitive Programming (CP)** and algorithms.
-- ☕ Currently learning **Java** and **OOP**.
-- ⚡ In my free time I solve problems on Codeforces and build C++ projects.
+I'm a third-year Computer Science student at Palestine Polytechnic University. I focus on backend development with TypeScript and Node.js, and I practise competitive programming in C++.
 
----
+I completed backend development training as a Software Engineering Intern at ASAL Technologies. I'm also learning Java and OOP.
 
-## 🛠 Skills & Tools
+## Projects
 
-<div align="left">
-  <!-- Programming Languages -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="C++" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="C" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="Java" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="TypeScript" />
+- **[Log Ingestion & Query Service](https://github.com/Obada111/log-ingestion-query-service)**: log ingestion with filtering, aggregation and retention. *TypeScript, Fastify, PostgreSQL, Docker*
+- **[CP Coach](https://github.com/Obada111/cp-coach)**: a Codeforces coaching dashboard. Live demo currently unavailable. *TypeScript, React, Node.js, Supabase*
+- **[Task Management API](https://github.com/Obada111/task-management-api)**: a REST API for managing tasks. *TypeScript, Node.js, Express*
+- **[Smart File Organizer](https://github.com/Obada111/Smart-File-Organizer)**: sorts files, detects duplicates and supports undo. *Python*
 
-  <!-- Tools -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="GitHub" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="VS Code" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="Linux" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cmake/cmake-original.svg" height="40" alt="CMake" />
-</div>
+## Competitive Programming
 
-**Core:** Algorithms · Data Structures · Graphs · DP · Greedy · Number Theory · STL (C++)  
-**Tools:** g++ · GDB · Valgrind · Visual Studio Code · CLion · Git & GitHub
+- Codeforces [Obadajo](https://codeforces.com/profile/Obadajo): max rating **1426 (Specialist)**
+- **800+** problems solved and 31 rated contests
+- Competed in IEEE Xtreme
 
----
+## Skills
 
-## 🚀 Featured Projects
-- **CP-Notebook** — Collection of competitive programming templates and solved problems in C++.
-- **Algorithm-Demos** — Small projects that visualize algorithms like BFS, DFS, and shortest paths.
-- **Personal-Portfolio** — My projects and short explanations.
-
----
-
-## 📈 GitHub & CF Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Obada111&show_icons=true&theme=dark&count_private=true" alt="GitHub Stats" />
-  <br/><br/>
-  <img src="https://streak-stats.demolab.com?user=Obada111&locale=en&mode=daily&theme=dark" alt="GitHub Streak" />
-</p>
-
-
-
----
-
-## 📫 Contact
-- LinkedIn: https://www.linkedin.com/in/obada-joba
-- GitHub: https://github.com/Obada111
-- VJudge: https://vjudge.net/user/Obadajo
-- Boot.dev: https://www.boot.dev/u/obada-joba
-- LeetCode: https://leetcode.com/u/JZWJ0M6VQj/
+- **Languages:** C++, C, TypeScript, JavaScript, Python, Java, HTML
+- **Backend:** Node.js, Express, Fastify, PostgreSQL, REST APIs, Docker
+- **Problem solving:** algorithms, data structures, graphs, DP, greedy, number theory, STL
+- **Tools:** Git, Linux, CMake, g++, GDB, Valgrind, VS Code, CLion
